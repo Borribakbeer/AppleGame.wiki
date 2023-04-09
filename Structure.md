@@ -14,6 +14,7 @@ The game loop calls upon the different game states (for example "Main Menu" or "
 All abstract components are created in [ParentComponents.py](../tree/master/Data/Utils/ParentComponets.py "main program")
 
 - BaseSprite
+
      This component draws an image to the screen. It also has added functionality to reset the position of a given "Sprite" (Sprites are images)
 
 - GameObject
