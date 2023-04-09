@@ -18,8 +18,10 @@ All abstract components are created in [ParentComponents.py](../tree/master/Data
      This component draws an image to the screen. It also has added functionality to reset the position of a given "Sprite" (Sprites are images)
 
 - GameObject
+
      GameObjects derive from BaseSprites and therefore always have an image. GameObjects are the base class all entities should derive from.
 
 - Rigidbody
+
      The rigid body calculates physics. It works in a worldposition in units while the sprite works in a screen position in pixels
 
