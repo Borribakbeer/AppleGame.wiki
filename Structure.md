@@ -27,6 +27,9 @@ All abstract components are created in [ParentComponents.py](../tree/master/Data
 
 ### Tags
 Every component can have multiple tags in the set self.tags. Certain tags do certain things:
+
      "DRAWABLE" - shows the camera it should treat the object as a sprite
+
      "GROUND" - shows the camera it should treat the object as ground (unsorted an behind sorted sprites)
+
      "COLLECTION" - shows the camera the object is a collection of sprites
